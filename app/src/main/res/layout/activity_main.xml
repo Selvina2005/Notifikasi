@@ -22,6 +22,8 @@
         android:text="@string/welcome_massage"
         android:textColor="@color/purple_amikom"/>
 
+
+
     <EditText
         android:id="@+id/et_username"
         android:layout_width="match_parent"
