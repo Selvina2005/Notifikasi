@@ -1,6 +1,7 @@
 package com.example.myapplication
 
 import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
@@ -24,6 +25,13 @@ class HomeActivity : AppCompatActivity() {
         val tvWelcomeMessage: TextView = findViewById(R.id.tv_welcome_message)
         val username = intent.getStringExtra("EXTRA_USERNAME")
         tvWelcomeMessage.text = "Selamat Datang, $username!"
+
+        val btnBukaWeb: Button = findViewById(R.id.btnBukaWeb)
+        btnBukaWeb.setOnClickListener {
+            val intent = Intent(Intent.ACTION_VIEW,
+                Uri.parse("https://amikom.ac.id"))
+            startActivity(intent)
+        }
 
     }
 }
